@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Node.js dependencies (if you have frontend code)
+node_modules/
+
+# Build output from frontend (React/Vue/etc.)
+build/
+dist/
+
+# IntelliJ / Eclipse / VS Code settings
+.idea/
+.vscode/
+*.iml
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper binaries (optional, but usually kept)
+.mvn/wrapper/maven-wrapper.jar
